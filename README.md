@@ -2,7 +2,7 @@
 
 #### 👷 Check out what I'm currently working on
  
-- [skatkov/aimusictube.com](https://github.com/skatkov/aimusictube.com) -  (4 days ago) 
+- [skatkov/aimusictube.com](https://github.com/skatkov/aimusictube.com) -  (5 days ago) 
 - [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (1 week ago) 
 - [skatkov/devtui](https://github.com/skatkov/devtui) - A Swiss-army app for developers (1 week ago) 
 - [trungdq88/Awesome-Black-Friday-Cyber-Monday](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) - Awesome apps, software, and SaaS deals on Black Friday. (2 weeks ago) 
@@ -19,9 +19,9 @@
 
 #### 🔨 My recent Pull Requests
  
-- [Quality checks](https://github.com/skatkov/aimusictube.com/pull/1) on [skatkov/aimusictube.com](https://github.com/skatkov/aimusictube.com) (4 days ago) 
-- [Default SerpApi tool results to Markdown](https://github.com/serpapi/opencode-serpapi/pull/6) on [serpapi/opencode-serpapi](https://github.com/serpapi/opencode-serpapi) (6 days ago) 
-- [Default OpenCode web search to SerpApi when unconfigured](https://github.com/serpapi/opencode-serpapi/pull/5) on [serpapi/opencode-serpapi](https://github.com/serpapi/opencode-serpapi) (6 days ago) 
+- [Quality checks](https://github.com/skatkov/aimusictube.com/pull/1) on [skatkov/aimusictube.com](https://github.com/skatkov/aimusictube.com) (5 days ago) 
+- [Default SerpApi tool results to Markdown](https://github.com/serpapi/opencode-serpapi/pull/6) on [serpapi/opencode-serpapi](https://github.com/serpapi/opencode-serpapi) (1 week ago) 
+- [Default OpenCode web search to SerpApi when unconfigured](https://github.com/serpapi/opencode-serpapi/pull/5) on [serpapi/opencode-serpapi](https://github.com/serpapi/opencode-serpapi) (1 week ago) 
 - [Enable POSH by default in all projects](https://github.com/skatkov/posh-mcp/pull/15) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (1 week ago) 
 - [Reuse POSH context and print compact tool results](https://github.com/skatkov/posh-mcp/pull/14) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (1 week ago) 
 - [Reuse POSH context and print compact tool results](https://github.com/skatkov/posh-mcp/pull/13) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (1 week ago) 
