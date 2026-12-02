@@ -2,8 +2,8 @@
 
 #### 👷 Check out what I'm currently working on
  
-- [skatkov/aimusictube.com](https://github.com/skatkov/aimusictube.com) -  (6 days ago) 
-- [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (1 week ago) 
+- [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (1 day ago) 
+- [skatkov/aimusictube.com](https://github.com/skatkov/aimusictube.com) -  (1 week ago) 
 - [skatkov/devtui](https://github.com/skatkov/devtui) - A Swiss-army app for developers (1 week ago) 
 - [trungdq88/Awesome-Black-Friday-Cyber-Monday](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) - Awesome apps, software, and SaaS deals on Black Friday. (2 weeks ago) 
 - [xijo/reverse_markdown](https://github.com/xijo/reverse_markdown) - Ruby gem to convert html into markdown (2 weeks ago)
@@ -19,16 +19,16 @@
 
 #### 🔨 My recent Pull Requests
  
-- [Experiment: Lightpanda backend for WebFetch](https://github.com/skatkov/opencode-lightpanda/pull/8) on [skatkov/opencode-lightpanda](https://github.com/skatkov/opencode-lightpanda) (1 day ago) 
-- [Quality checks](https://github.com/skatkov/aimusictube.com/pull/1) on [skatkov/aimusictube.com](https://github.com/skatkov/aimusictube.com) (6 days ago) 
+- [Show the constructed class in RBS constructor signatures](https://github.com/ruby/rdoc/pull/1897) on [ruby/rdoc](https://github.com/ruby/rdoc) (1 day ago) 
+- [Bump ruby/setup-ruby to v1.346.0](https://github.com/ruby/rdoc/pull/1896) on [ruby/rdoc](https://github.com/ruby/rdoc) (1 day ago) 
+- [Reuse aliki pages sidebar](https://github.com/ruby/rdoc/pull/1895) on [ruby/rdoc](https://github.com/ruby/rdoc) (1 day ago) 
+- [Load CGI once for HTML anchors, reduce build time by 23%](https://github.com/ruby/rdoc/pull/1894) on [ruby/rdoc](https://github.com/ruby/rdoc) (1 day ago) 
+- [Experiment: Lightpanda backend for WebFetch](https://github.com/skatkov/opencode-lightpanda/pull/8) on [skatkov/opencode-lightpanda](https://github.com/skatkov/opencode-lightpanda) (2 days ago) 
+- [Quality checks](https://github.com/skatkov/aimusictube.com/pull/1) on [skatkov/aimusictube.com](https://github.com/skatkov/aimusictube.com) (1 week ago) 
 - [Default SerpApi tool results to Markdown](https://github.com/serpapi/opencode-serpapi/pull/6) on [serpapi/opencode-serpapi](https://github.com/serpapi/opencode-serpapi) (1 week ago) 
 - [Default OpenCode web search to SerpApi when unconfigured](https://github.com/serpapi/opencode-serpapi/pull/5) on [serpapi/opencode-serpapi](https://github.com/serpapi/opencode-serpapi) (1 week ago) 
 - [Enable POSH by default in all projects](https://github.com/skatkov/posh-mcp/pull/15) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (1 week ago) 
-- [Reuse POSH context and print compact tool results](https://github.com/skatkov/posh-mcp/pull/14) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (1 week ago) 
-- [Reuse POSH context and print compact tool results](https://github.com/skatkov/posh-mcp/pull/13) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (1 week ago) 
-- [Batch exact-match POSH lookups in Codex](https://github.com/skatkov/posh-mcp/pull/12) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (1 week ago) 
-- [Benchmark POSH adoption in Codex and trim tool discovery](https://github.com/skatkov/posh-mcp/pull/11) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (1 week ago) 
-- [Add DevTUI preview GIF](https://github.com/skatkov/devtui/pull/255) on [skatkov/devtui](https://github.com/skatkov/devtui) (1 week ago)
+- [Reuse POSH context and print compact tool results](https://github.com/skatkov/posh-mcp/pull/14) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (1 week ago)
 
 #### 📓 Gists I wrote
  
