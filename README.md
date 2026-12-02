@@ -21,7 +21,7 @@
  
 - [Show the constructed class in RBS constructor signatures](https://github.com/ruby/rdoc/pull/1897) on [ruby/rdoc](https://github.com/ruby/rdoc) (1 day ago) 
 - [Bump ruby/setup-ruby to v1.346.0](https://github.com/ruby/rdoc/pull/1896) on [ruby/rdoc](https://github.com/ruby/rdoc) (1 day ago) 
-- [Reuse aliki pages sidebar](https://github.com/ruby/rdoc/pull/1895) on [ruby/rdoc](https://github.com/ruby/rdoc) (1 day ago) 
+- [Reuse aliki pages sidebar to improve performance for bigger gems](https://github.com/ruby/rdoc/pull/1895) on [ruby/rdoc](https://github.com/ruby/rdoc) (1 day ago) 
 - [Load CGI once for HTML anchors, reduce build time by 23%](https://github.com/ruby/rdoc/pull/1894) on [ruby/rdoc](https://github.com/ruby/rdoc) (1 day ago) 
 - [Experiment: Lightpanda backend for WebFetch](https://github.com/skatkov/opencode-lightpanda/pull/8) on [skatkov/opencode-lightpanda](https://github.com/skatkov/opencode-lightpanda) (2 days ago) 
 - [Quality checks](https://github.com/skatkov/aimusictube.com/pull/1) on [skatkov/aimusictube.com](https://github.com/skatkov/aimusictube.com) (1 week ago) 
