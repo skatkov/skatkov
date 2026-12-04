@@ -19,6 +19,7 @@
 
 #### 🔨 My recent Pull Requests
  
+- [show baseline test progress in the worker panel](https://github.com/gooze-dev/gooze/pull/287) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (today) 
 - [Require Rails 8.0 or newer](https://github.com/skatkov/webhukhs/pull/27) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (today) 
 - [Show the constructed class in RBS constructor signatures](https://github.com/ruby/rdoc/pull/1897) on [ruby/rdoc](https://github.com/ruby/rdoc) (3 days ago) 
 - [Bump ruby/setup-ruby to v1.346.0](https://github.com/ruby/rdoc/pull/1896) on [ruby/rdoc](https://github.com/ruby/rdoc) (3 days ago) 
@@ -27,8 +28,7 @@
 - [Experiment: Lightpanda backend for WebFetch](https://github.com/skatkov/opencode-lightpanda/pull/8) on [skatkov/opencode-lightpanda](https://github.com/skatkov/opencode-lightpanda) (4 days ago) 
 - [Quality checks](https://github.com/skatkov/aimusictube.com/pull/1) on [skatkov/aimusictube.com](https://github.com/skatkov/aimusictube.com) (1 week ago) 
 - [Default SerpApi tool results to Markdown](https://github.com/serpapi/opencode-serpapi/pull/6) on [serpapi/opencode-serpapi](https://github.com/serpapi/opencode-serpapi) (1 week ago) 
-- [Default OpenCode web search to SerpApi when unconfigured](https://github.com/serpapi/opencode-serpapi/pull/5) on [serpapi/opencode-serpapi](https://github.com/serpapi/opencode-serpapi) (1 week ago) 
-- [Enable POSH by default in all projects](https://github.com/skatkov/posh-mcp/pull/15) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (1 week ago)
+- [Default OpenCode web search to SerpApi when unconfigured](https://github.com/serpapi/opencode-serpapi/pull/5) on [serpapi/opencode-serpapi](https://github.com/serpapi/opencode-serpapi) (1 week ago)
 
 #### 📓 Gists I wrote
  
