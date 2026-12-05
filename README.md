@@ -2,8 +2,8 @@
 
 #### 👷 Check out what I'm currently working on
  
-- [skatkov/webhukhs](https://github.com/skatkov/webhukhs) - Webhook processing engine for Rails apps (today) 
-- [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (3 days ago) 
+- [skatkov/webhukhs](https://github.com/skatkov/webhukhs) - Webhook processing engine for Rails apps (1 day ago) 
+- [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (4 days ago) 
 - [skatkov/aimusictube.com](https://github.com/skatkov/aimusictube.com) -  (1 week ago) 
 - [skatkov/devtui](https://github.com/skatkov/devtui) - A Swiss-army app for developers (2 weeks ago) 
 - [trungdq88/Awesome-Black-Friday-Cyber-Monday](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) - Awesome apps, software, and SaaS deals on Black Friday. (2 weeks ago)
@@ -19,13 +19,13 @@
 
 #### 🔨 My recent Pull Requests
  
-- [show baseline test progress in the worker panel](https://github.com/gooze-dev/gooze/pull/287) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (today) 
-- [Require Rails 8.0 or newer](https://github.com/skatkov/webhukhs/pull/27) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (today) 
-- [Show the constructed class in RBS constructor signatures](https://github.com/ruby/rdoc/pull/1897) on [ruby/rdoc](https://github.com/ruby/rdoc) (3 days ago) 
-- [Bump ruby/setup-ruby to v1.346.0](https://github.com/ruby/rdoc/pull/1896) on [ruby/rdoc](https://github.com/ruby/rdoc) (3 days ago) 
-- [Reuse aliki pages sidebar to improve performance for bigger gems](https://github.com/ruby/rdoc/pull/1895) on [ruby/rdoc](https://github.com/ruby/rdoc) (3 days ago) 
-- [Load CGI once for HTML anchors, reduce build time by 23%](https://github.com/ruby/rdoc/pull/1894) on [ruby/rdoc](https://github.com/ruby/rdoc) (3 days ago) 
-- [Experiment: Lightpanda backend for WebFetch](https://github.com/skatkov/opencode-lightpanda/pull/8) on [skatkov/opencode-lightpanda](https://github.com/skatkov/opencode-lightpanda) (4 days ago) 
+- [show baseline test progress in the worker panel](https://github.com/gooze-dev/gooze/pull/287) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 day ago) 
+- [Require Rails 8.0 or newer](https://github.com/skatkov/webhukhs/pull/27) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (1 day ago) 
+- [Show the constructed class in RBS constructor signatures](https://github.com/ruby/rdoc/pull/1897) on [ruby/rdoc](https://github.com/ruby/rdoc) (4 days ago) 
+- [Bump ruby/setup-ruby to v1.346.0](https://github.com/ruby/rdoc/pull/1896) on [ruby/rdoc](https://github.com/ruby/rdoc) (4 days ago) 
+- [Reuse aliki pages sidebar to improve performance for bigger gems](https://github.com/ruby/rdoc/pull/1895) on [ruby/rdoc](https://github.com/ruby/rdoc) (4 days ago) 
+- [Load CGI once for HTML anchors, reduce build time by 23%](https://github.com/ruby/rdoc/pull/1894) on [ruby/rdoc](https://github.com/ruby/rdoc) (4 days ago) 
+- [Experiment: Lightpanda backend for WebFetch](https://github.com/skatkov/opencode-lightpanda/pull/8) on [skatkov/opencode-lightpanda](https://github.com/skatkov/opencode-lightpanda) (5 days ago) 
 - [Quality checks](https://github.com/skatkov/aimusictube.com/pull/1) on [skatkov/aimusictube.com](https://github.com/skatkov/aimusictube.com) (1 week ago) 
 - [Default SerpApi tool results to Markdown](https://github.com/serpapi/opencode-serpapi/pull/6) on [serpapi/opencode-serpapi](https://github.com/serpapi/opencode-serpapi) (1 week ago) 
 - [Default OpenCode web search to SerpApi when unconfigured](https://github.com/serpapi/opencode-serpapi/pull/5) on [serpapi/opencode-serpapi](https://github.com/serpapi/opencode-serpapi) (1 week ago)
