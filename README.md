@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
  
-- [gooze-dev/gooze](https://github.com/gooze-dev/gooze) - Mutation testing for Go: incremental cache, CI sharding, OCI baselines (1 day ago) 
+- [ruby/rdoc](https://github.com/ruby/rdoc) - RDoc produces HTML and online documentation for Ruby projects. (today) 
 - [skatkov/webhukhs](https://github.com/skatkov/webhukhs) - Webhook processing engine for Rails apps (1 day ago) 
+- [gooze-dev/gooze](https://github.com/gooze-dev/gooze) - Mutation testing for Go: incremental cache, CI sharding, OCI baselines (1 day ago) 
 - [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (4 days ago) 
-- [skatkov/aimusictube.com](https://github.com/skatkov/aimusictube.com) -  (1 week ago) 
-- [skatkov/devtui](https://github.com/skatkov/devtui) - A Swiss-army app for developers (2 weeks ago)
+- [skatkov/aimusictube.com](https://github.com/skatkov/aimusictube.com) -  (1 week ago)
 
 #### 🌱 My latest projects
  
@@ -19,6 +19,7 @@
 
 #### 🔨 My recent Pull Requests
  
+- [Autodetect mutation worker count](https://github.com/gooze-dev/gooze/pull/294) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (today) 
 - [show baseline test progress in the worker panel](https://github.com/gooze-dev/gooze/pull/287) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 day ago) 
 - [Require Rails 8.0 or newer](https://github.com/skatkov/webhukhs/pull/27) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (1 day ago) 
 - [Show the constructed class in RBS constructor signatures](https://github.com/ruby/rdoc/pull/1897) on [ruby/rdoc](https://github.com/ruby/rdoc) (4 days ago) 
@@ -27,8 +28,7 @@
 - [Load CGI once for HTML anchors, reduce build time by 23%](https://github.com/ruby/rdoc/pull/1894) on [ruby/rdoc](https://github.com/ruby/rdoc) (4 days ago) 
 - [Experiment: Lightpanda backend for WebFetch](https://github.com/skatkov/opencode-lightpanda/pull/8) on [skatkov/opencode-lightpanda](https://github.com/skatkov/opencode-lightpanda) (5 days ago) 
 - [Quality checks](https://github.com/skatkov/aimusictube.com/pull/1) on [skatkov/aimusictube.com](https://github.com/skatkov/aimusictube.com) (1 week ago) 
-- [Default SerpApi tool results to Markdown](https://github.com/serpapi/opencode-serpapi/pull/6) on [serpapi/opencode-serpapi](https://github.com/serpapi/opencode-serpapi) (1 week ago) 
-- [Default OpenCode web search to SerpApi when unconfigured](https://github.com/serpapi/opencode-serpapi/pull/5) on [serpapi/opencode-serpapi](https://github.com/serpapi/opencode-serpapi) (1 week ago)
+- [Default SerpApi tool results to Markdown](https://github.com/serpapi/opencode-serpapi/pull/6) on [serpapi/opencode-serpapi](https://github.com/serpapi/opencode-serpapi) (1 week ago)
 
 #### 📓 Gists I wrote
  
