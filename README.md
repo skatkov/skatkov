@@ -2,10 +2,10 @@
 
 #### 👷 Check out what I'm currently working on
  
-- [ruby/rdoc](https://github.com/ruby/rdoc) - RDoc produces HTML and online documentation for Ruby projects. (today) 
-- [skatkov/webhukhs](https://github.com/skatkov/webhukhs) - Webhook processing engine for Rails apps (1 day ago) 
-- [gooze-dev/gooze](https://github.com/gooze-dev/gooze) - Mutation testing for Go: incremental cache, CI sharding, OCI baselines (1 day ago) 
-- [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (4 days ago) 
+- [ruby/rdoc](https://github.com/ruby/rdoc) - RDoc produces HTML and online documentation for Ruby projects. (1 day ago) 
+- [skatkov/webhukhs](https://github.com/skatkov/webhukhs) - Webhook processing engine for Rails apps (2 days ago) 
+- [gooze-dev/gooze](https://github.com/gooze-dev/gooze) - Mutation testing for Go: incremental cache, CI sharding, OCI baselines (2 days ago) 
+- [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (5 days ago) 
 - [skatkov/aimusictube.com](https://github.com/skatkov/aimusictube.com) -  (1 week ago)
 
 #### 🌱 My latest projects
@@ -19,14 +19,14 @@
 
 #### 🔨 My recent Pull Requests
  
-- [Autodetect mutation worker count](https://github.com/gooze-dev/gooze/pull/294) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (today) 
-- [show baseline test progress in the worker panel](https://github.com/gooze-dev/gooze/pull/287) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 day ago) 
-- [Require Rails 8.0 or newer](https://github.com/skatkov/webhukhs/pull/27) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (1 day ago) 
-- [Show the constructed class in RBS constructor signatures](https://github.com/ruby/rdoc/pull/1897) on [ruby/rdoc](https://github.com/ruby/rdoc) (4 days ago) 
-- [Bump ruby/setup-ruby to v1.346.0](https://github.com/ruby/rdoc/pull/1896) on [ruby/rdoc](https://github.com/ruby/rdoc) (4 days ago) 
-- [Reuse aliki pages sidebar to improve performance for bigger gems](https://github.com/ruby/rdoc/pull/1895) on [ruby/rdoc](https://github.com/ruby/rdoc) (4 days ago) 
-- [Load CGI once for HTML anchors, reduce build time by 23%](https://github.com/ruby/rdoc/pull/1894) on [ruby/rdoc](https://github.com/ruby/rdoc) (4 days ago) 
-- [Experiment: Lightpanda backend for WebFetch](https://github.com/skatkov/opencode-lightpanda/pull/8) on [skatkov/opencode-lightpanda](https://github.com/skatkov/opencode-lightpanda) (5 days ago) 
+- [Autodetect mutation worker count](https://github.com/gooze-dev/gooze/pull/294) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 day ago) 
+- [show baseline test progress in the worker panel](https://github.com/gooze-dev/gooze/pull/287) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (2 days ago) 
+- [Require Rails 8.0 or newer](https://github.com/skatkov/webhukhs/pull/27) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (2 days ago) 
+- [Show the constructed class in RBS constructor signatures](https://github.com/ruby/rdoc/pull/1897) on [ruby/rdoc](https://github.com/ruby/rdoc) (5 days ago) 
+- [Bump ruby/setup-ruby to v1.346.0](https://github.com/ruby/rdoc/pull/1896) on [ruby/rdoc](https://github.com/ruby/rdoc) (5 days ago) 
+- [Reuse aliki pages sidebar to improve performance for bigger gems](https://github.com/ruby/rdoc/pull/1895) on [ruby/rdoc](https://github.com/ruby/rdoc) (5 days ago) 
+- [Load CGI once for HTML anchors, reduce build time by 23%](https://github.com/ruby/rdoc/pull/1894) on [ruby/rdoc](https://github.com/ruby/rdoc) (5 days ago) 
+- [Experiment: Lightpanda backend for WebFetch](https://github.com/skatkov/opencode-lightpanda/pull/8) on [skatkov/opencode-lightpanda](https://github.com/skatkov/opencode-lightpanda) (6 days ago) 
 - [Quality checks](https://github.com/skatkov/aimusictube.com/pull/1) on [skatkov/aimusictube.com](https://github.com/skatkov/aimusictube.com) (1 week ago) 
 - [Default SerpApi tool results to Markdown](https://github.com/serpapi/opencode-serpapi/pull/6) on [serpapi/opencode-serpapi](https://github.com/serpapi/opencode-serpapi) (1 week ago)
 
