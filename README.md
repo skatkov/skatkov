@@ -19,6 +19,8 @@
 
 #### 🔨 My recent Pull Requests
  
+- [Add Pi and pi-durable extensions](https://github.com/skatkov/posh-mcp/pull/16) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (today) 
+- [chore: configure mise tools and tasks](https://github.com/skatkov/devtui/pull/265) on [skatkov/devtui](https://github.com/skatkov/devtui) (today) 
 - [Autodetect mutation worker count](https://github.com/gooze-dev/gooze/pull/294) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (3 days ago) 
 - [show baseline test progress in the worker panel](https://github.com/gooze-dev/gooze/pull/287) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (4 days ago) 
 - [Require Rails 8.0 or newer](https://github.com/skatkov/webhukhs/pull/27) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (4 days ago) 
@@ -26,9 +28,7 @@
 - [Bump ruby/setup-ruby to v1.346.0](https://github.com/ruby/rdoc/pull/1896) on [ruby/rdoc](https://github.com/ruby/rdoc) (1 week ago) 
 - [Reuse aliki pages sidebar to improve performance for bigger gems](https://github.com/ruby/rdoc/pull/1895) on [ruby/rdoc](https://github.com/ruby/rdoc) (1 week ago) 
 - [Load CGI once for HTML anchors, reduce build time by 23%](https://github.com/ruby/rdoc/pull/1894) on [ruby/rdoc](https://github.com/ruby/rdoc) (1 week ago) 
-- [Experiment: Lightpanda backend for WebFetch](https://github.com/skatkov/opencode-lightpanda/pull/8) on [skatkov/opencode-lightpanda](https://github.com/skatkov/opencode-lightpanda) (1 week ago) 
-- [Quality checks](https://github.com/skatkov/aimusictube.com/pull/1) on [skatkov/aimusictube.com](https://github.com/skatkov/aimusictube.com) (1 week ago) 
-- [Default SerpApi tool results to Markdown](https://github.com/serpapi/opencode-serpapi/pull/6) on [serpapi/opencode-serpapi](https://github.com/serpapi/opencode-serpapi) (2 weeks ago)
+- [Experiment: Lightpanda backend for WebFetch](https://github.com/skatkov/opencode-lightpanda/pull/8) on [skatkov/opencode-lightpanda](https://github.com/skatkov/opencode-lightpanda) (1 week ago)
 
 #### 📓 Gists I wrote
  
