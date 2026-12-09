@@ -19,6 +19,8 @@
 
 #### 🔨 My recent Pull Requests
  
+- [Add POSH vs GitHits vs Context7 comparison benchmarks](https://github.com/skatkov/posh-mcp/pull/18) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (today) 
+- [Focus POSH skill lookups on the evidence needed](https://github.com/skatkov/posh-mcp/pull/17) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (today) 
 - [Add Pi and pi-durable extensions](https://github.com/skatkov/posh-mcp/pull/16) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (1 day ago) 
 - [chore: configure mise tools and tasks](https://github.com/skatkov/devtui/pull/265) on [skatkov/devtui](https://github.com/skatkov/devtui) (1 day ago) 
 - [Autodetect mutation worker count](https://github.com/gooze-dev/gooze/pull/294) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (4 days ago) 
@@ -26,9 +28,7 @@
 - [Require Rails 8.0 or newer](https://github.com/skatkov/webhukhs/pull/27) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (5 days ago) 
 - [Show the constructed class in RBS constructor signatures](https://github.com/ruby/rdoc/pull/1897) on [ruby/rdoc](https://github.com/ruby/rdoc) (1 week ago) 
 - [Bump ruby/setup-ruby to v1.346.0](https://github.com/ruby/rdoc/pull/1896) on [ruby/rdoc](https://github.com/ruby/rdoc) (1 week ago) 
-- [Reuse aliki pages sidebar to improve performance for bigger gems](https://github.com/ruby/rdoc/pull/1895) on [ruby/rdoc](https://github.com/ruby/rdoc) (1 week ago) 
-- [Load CGI once for HTML anchors, reduce build time by 23%](https://github.com/ruby/rdoc/pull/1894) on [ruby/rdoc](https://github.com/ruby/rdoc) (1 week ago) 
-- [Experiment: Lightpanda backend for WebFetch](https://github.com/skatkov/opencode-lightpanda/pull/8) on [skatkov/opencode-lightpanda](https://github.com/skatkov/opencode-lightpanda) (1 week ago)
+- [Reuse aliki pages sidebar to improve performance for bigger gems](https://github.com/ruby/rdoc/pull/1895) on [ruby/rdoc](https://github.com/ruby/rdoc) (1 week ago)
 
 #### 📓 Gists I wrote
  
