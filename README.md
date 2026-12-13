@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
  
-- [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (2 days ago) 
+- [skatkov/yard-markdown](https://github.com/skatkov/yard-markdown) - yard plugin to generate markdown documentation (1 day ago) 
+- [skatkov/rdoc-markdown](https://github.com/skatkov/rdoc-markdown) - RDoc plugin to output markdown documentation (1 day ago) 
+- [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (3 days ago) 
 - [ruby/rdoc](https://github.com/ruby/rdoc) - RDoc produces HTML and online documentation for Ruby projects. (1 week ago) 
-- [skatkov/webhukhs](https://github.com/skatkov/webhukhs) - Webhook processing engine for Rails apps (1 week ago) 
-- [gooze-dev/gooze](https://github.com/gooze-dev/gooze) - Mutation testing for Go: incremental cache, CI sharding, OCI baselines (1 week ago) 
-- [skatkov/aimusictube.com](https://github.com/skatkov/aimusictube.com) -  (2 weeks ago)
+- [skatkov/webhukhs](https://github.com/skatkov/webhukhs) - Webhook processing engine for Rails apps (1 week ago)
 
 #### 🌱 My latest projects
  
@@ -19,16 +19,16 @@
 
 #### 🔨 My recent Pull Requests
  
-- [Add Antigravity PreToolUse/SessionStart hooks and fix .bundle path detection](https://github.com/skatkov/posh-mcp/pull/21) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (1 day ago) 
-- [Publish standalone pi-posh and pi-durable-posh npm packages](https://github.com/skatkov/posh-mcp/pull/20) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (2 days ago) 
-- [Shorten plugin descriptions across manifests](https://github.com/skatkov/posh-mcp/pull/19) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (2 days ago) 
-- [Add POSH vs GitHits vs Context7 comparison benchmarks](https://github.com/skatkov/posh-mcp/pull/18) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (3 days ago) 
-- [Focus POSH skill lookups on the evidence needed](https://github.com/skatkov/posh-mcp/pull/17) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (3 days ago) 
-- [Add Pi and pi-durable extensions](https://github.com/skatkov/posh-mcp/pull/16) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (4 days ago) 
-- [chore: configure mise tools and tasks](https://github.com/skatkov/devtui/pull/265) on [skatkov/devtui](https://github.com/skatkov/devtui) (4 days ago) 
-- [Autodetect mutation worker count](https://github.com/gooze-dev/gooze/pull/294) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 week ago) 
-- [show baseline test progress in the worker panel](https://github.com/gooze-dev/gooze/pull/287) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 week ago) 
-- [Require Rails 8.0 or newer](https://github.com/skatkov/webhukhs/pull/27) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (1 week ago)
+- [Strip leading YAML frontmatter from copied Markdown pages](https://github.com/skatkov/rdoc-markdown/pull/136) on [skatkov/rdoc-markdown](https://github.com/skatkov/rdoc-markdown) (1 day ago) 
+- [Strip leading YAML frontmatter from copied Markdown files](https://github.com/skatkov/yard-markdown/pull/55) on [skatkov/yard-markdown](https://github.com/skatkov/yard-markdown) (1 day ago) 
+- [Add Antigravity PreToolUse/SessionStart hooks and fix .bundle path detection](https://github.com/skatkov/posh-mcp/pull/21) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (2 days ago) 
+- [Publish standalone pi-posh and pi-durable-posh npm packages](https://github.com/skatkov/posh-mcp/pull/20) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (3 days ago) 
+- [Shorten plugin descriptions across manifests](https://github.com/skatkov/posh-mcp/pull/19) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (3 days ago) 
+- [Add POSH vs GitHits vs Context7 comparison benchmarks](https://github.com/skatkov/posh-mcp/pull/18) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (4 days ago) 
+- [Focus POSH skill lookups on the evidence needed](https://github.com/skatkov/posh-mcp/pull/17) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (4 days ago) 
+- [Add Pi and pi-durable extensions](https://github.com/skatkov/posh-mcp/pull/16) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (5 days ago) 
+- [chore: configure mise tools and tasks](https://github.com/skatkov/devtui/pull/265) on [skatkov/devtui](https://github.com/skatkov/devtui) (5 days ago) 
+- [Autodetect mutation worker count](https://github.com/gooze-dev/gooze/pull/294) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 week ago)
 
 #### 📓 Gists I wrote
  
@@ -36,7 +36,7 @@
 - [RDoc Store Page Lookup Benchmark](https://gist.github.com/4acf6230fc6fbc99c69583c023390d72) (3 months ago) 
 - [RDoc lazy colored tokens benchmark](https://gist.github.com/7e509742651586c1b993a8b15b10a8da) (3 months ago) 
 - [GitHits session](https://gist.github.com/6430deb29aa17c068e15f72a12d6c25d) (5 months ago) 
-- [5000 top downloads from rubygems](https://gist.github.com/ee1a1876b936abf710baee364cd06e8b) (6 months ago)
+- [5000 top downloads from rubygems](https://gist.github.com/ee1a1876b936abf710baee364cd06e8b) (7 months ago)
 
 #### 📜 My blog posts
 
