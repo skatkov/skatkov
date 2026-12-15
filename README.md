@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
  
-- [skatkov/devtui](https://github.com/skatkov/devtui) - A Swiss-army app for developers (today) 
-- [skatkov/rdoc-markdown](https://github.com/skatkov/rdoc-markdown) - RDoc plugin to output markdown documentation (2 days ago) 
-- [skatkov/yard-markdown](https://github.com/skatkov/yard-markdown) - yard plugin to generate markdown documentation (2 days ago) 
-- [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (4 days ago) 
-- [ruby/rdoc](https://github.com/ruby/rdoc) - RDoc produces HTML and online documentation for Ruby projects. (1 week ago)
+- [gooze-dev/gooze](https://github.com/gooze-dev/gooze) - Mutation testing for Go: incremental cache, CI sharding, OCI baselines (today) 
+- [skatkov/devtui](https://github.com/skatkov/devtui) - A Swiss-army app for developers (1 day ago) 
+- [skatkov/rdoc-markdown](https://github.com/skatkov/rdoc-markdown) - RDoc plugin to output markdown documentation (3 days ago) 
+- [skatkov/yard-markdown](https://github.com/skatkov/yard-markdown) - yard plugin to generate markdown documentation (3 days ago) 
+- [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (5 days ago)
 
 #### 🌱 My latest projects
  
@@ -19,16 +19,16 @@
 
 #### 🔨 My recent Pull Requests
  
-- [Add GenevaDrive.report_suppressed? for job-level error trackers](https://github.com/julik/geneva_drive/pull/50) on [julik/geneva_drive](https://github.com/julik/geneva_drive) (today) 
-- [test(cmd): clone root command slice before fang.Execute in executeDevtui](https://github.com/skatkov/devtui/pull/270) on [skatkov/devtui](https://github.com/skatkov/devtui) (today) 
-- [Strip leading YAML frontmatter from copied Markdown pages](https://github.com/skatkov/rdoc-markdown/pull/136) on [skatkov/rdoc-markdown](https://github.com/skatkov/rdoc-markdown) (2 days ago) 
-- [Strip leading YAML frontmatter from copied Markdown files](https://github.com/skatkov/yard-markdown/pull/55) on [skatkov/yard-markdown](https://github.com/skatkov/yard-markdown) (2 days ago) 
-- [Add Antigravity PreToolUse/SessionStart hooks and fix .bundle path detection](https://github.com/skatkov/posh-mcp/pull/21) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (3 days ago) 
-- [Publish standalone pi-posh and pi-durable-posh npm packages](https://github.com/skatkov/posh-mcp/pull/20) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (4 days ago) 
-- [Shorten plugin descriptions across manifests](https://github.com/skatkov/posh-mcp/pull/19) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (4 days ago) 
-- [Add POSH vs GitHits vs Context7 comparison benchmarks](https://github.com/skatkov/posh-mcp/pull/18) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (5 days ago) 
-- [Focus POSH skill lookups on the evidence needed](https://github.com/skatkov/posh-mcp/pull/17) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (5 days ago) 
-- [Add Pi and pi-durable extensions](https://github.com/skatkov/posh-mcp/pull/16) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (6 days ago)
+- [Compile packages once to run mutant suite ~6 time faster](https://github.com/gooze-dev/gooze/pull/354) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (today) 
+- [replace TUI lifecycle booleans with explicit state machine](https://github.com/gooze-dev/gooze/pull/353) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (today) 
+- [tui: replace TUI lifecycle booleans with explicit state machine](https://github.com/skatkov/fork-gooze/pull/1) on [skatkov/fork-gooze](https://github.com/skatkov/fork-gooze) (today) 
+- [Add GenevaDrive.report_suppressed? for job-level error trackers](https://github.com/julik/geneva_drive/pull/50) on [julik/geneva_drive](https://github.com/julik/geneva_drive) (1 day ago) 
+- [test(cmd): clone root command slice before fang.Execute in executeDevtui](https://github.com/skatkov/devtui/pull/270) on [skatkov/devtui](https://github.com/skatkov/devtui) (1 day ago) 
+- [Strip leading YAML frontmatter from copied Markdown pages](https://github.com/skatkov/rdoc-markdown/pull/136) on [skatkov/rdoc-markdown](https://github.com/skatkov/rdoc-markdown) (3 days ago) 
+- [Strip leading YAML frontmatter from copied Markdown files](https://github.com/skatkov/yard-markdown/pull/55) on [skatkov/yard-markdown](https://github.com/skatkov/yard-markdown) (3 days ago) 
+- [Add Antigravity PreToolUse/SessionStart hooks and fix .bundle path detection](https://github.com/skatkov/posh-mcp/pull/21) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (4 days ago) 
+- [Publish standalone pi-posh and pi-durable-posh npm packages](https://github.com/skatkov/posh-mcp/pull/20) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (5 days ago) 
+- [Shorten plugin descriptions across manifests](https://github.com/skatkov/posh-mcp/pull/19) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (5 days ago)
 
 #### 📓 Gists I wrote
  
