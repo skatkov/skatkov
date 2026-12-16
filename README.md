@@ -19,16 +19,16 @@
 
 #### 🔨 My recent Pull Requests
  
+- [comparison: use go/types via ExprTypes instead of AST type guessing](https://github.com/gooze-dev/gooze/pull/370) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (today) 
+- [perf: index each file once instead of reparsing per comparison](https://github.com/gooze-dev/gooze/pull/369) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (today) 
+- [perf: render unified diffs directly and drop go-difflib](https://github.com/gooze-dev/gooze/pull/368) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (today) 
+- [bug: guard shadowed or zero-arg len and cap calls](https://github.com/gooze-dev/gooze/pull/367) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (today) 
+- [comparison &amp; diff: fix shadowed len/cap crash, move type checks to go/types, and speed up mutation generation 5-6x](https://github.com/skatkov/fork-gooze/pull/3) on [skatkov/fork-gooze](https://github.com/skatkov/fork-gooze) (today) 
+- [bug: deduplicate schemata mutant IDs and guard binary lifecycle](https://github.com/gooze-dev/gooze/pull/366) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (today) 
 - [defer 1 MiB outputBuffer ring allocation to improve performance and memory allocation](https://github.com/gooze-dev/gooze/pull/364) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 day ago) 
 - [stage OCI pull unpack and protect reserved report dirs](https://github.com/gooze-dev/gooze/pull/363) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 day ago) 
 - [adapter: bound archive decompression and fail on truncated tar entries](https://github.com/gooze-dev/gooze/pull/362) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 day ago) 
-- [ci: cache gooze binary in mutation testing workflow](https://github.com/gooze-dev/gooze/pull/361) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 day ago) 
-- [replace tablewriter with stdlib table formatter](https://github.com/gooze-dev/gooze/pull/360) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 day ago) 
-- [Reuse compiled schemata binary for baseline checks](https://github.com/gooze-dev/gooze/pull/359) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 day ago) 
-- [Stop scanning all of /proc to significantly improve performance](https://github.com/gooze-dev/gooze/pull/358) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 day ago) 
-- [Interleave multi-package dispatch to eliminate per-package serial convoy](https://github.com/gooze-dev/gooze/pull/357) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 day ago) 
-- [Reuse schemata binary for baseline checks and interleave multi-package dispatch](https://github.com/skatkov/fork-gooze/pull/2) on [skatkov/fork-gooze](https://github.com/skatkov/fork-gooze) (1 day ago) 
-- [emit //line directives in mutant schemata to preserve stack trace lines](https://github.com/gooze-dev/gooze/pull/356) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 day ago)
+- [ci: cache gooze binary in mutation testing workflow](https://github.com/gooze-dev/gooze/pull/361) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 day ago)
 
 #### 📓 Gists I wrote
  
