@@ -3,10 +3,10 @@
 #### 👷 Check out what I'm currently working on
  
 - [gooze-dev/gooze](https://github.com/gooze-dev/gooze) - Mutation testing for Go: incremental cache, CI sharding, OCI baselines (today) 
-- [skatkov/devtui](https://github.com/skatkov/devtui) - A Swiss-army app for developers (1 day ago) 
-- [skatkov/rdoc-markdown](https://github.com/skatkov/rdoc-markdown) - RDoc plugin to output markdown documentation (3 days ago) 
-- [skatkov/yard-markdown](https://github.com/skatkov/yard-markdown) - yard plugin to generate markdown documentation (3 days ago) 
-- [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (5 days ago)
+- [skatkov/devtui](https://github.com/skatkov/devtui) - A Swiss-army app for developers (2 days ago) 
+- [skatkov/yard-markdown](https://github.com/skatkov/yard-markdown) - yard plugin to generate markdown documentation (4 days ago) 
+- [skatkov/rdoc-markdown](https://github.com/skatkov/rdoc-markdown) - RDoc plugin to output markdown documentation (4 days ago) 
+- [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (6 days ago)
 
 #### 🌱 My latest projects
  
@@ -19,16 +19,16 @@
 
 #### 🔨 My recent Pull Requests
  
-- [Compile packages once to run mutant suite ~6 time faster](https://github.com/gooze-dev/gooze/pull/354) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (today) 
-- [replace TUI lifecycle booleans with explicit state machine](https://github.com/gooze-dev/gooze/pull/353) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (today) 
-- [tui: replace TUI lifecycle booleans with explicit state machine](https://github.com/skatkov/fork-gooze/pull/1) on [skatkov/fork-gooze](https://github.com/skatkov/fork-gooze) (today) 
-- [Add GenevaDrive.report_suppressed? for job-level error trackers](https://github.com/julik/geneva_drive/pull/50) on [julik/geneva_drive](https://github.com/julik/geneva_drive) (1 day ago) 
-- [test(cmd): clone root command slice before fang.Execute in executeDevtui](https://github.com/skatkov/devtui/pull/270) on [skatkov/devtui](https://github.com/skatkov/devtui) (1 day ago) 
-- [Strip leading YAML frontmatter from copied Markdown pages](https://github.com/skatkov/rdoc-markdown/pull/136) on [skatkov/rdoc-markdown](https://github.com/skatkov/rdoc-markdown) (3 days ago) 
-- [Strip leading YAML frontmatter from copied Markdown files](https://github.com/skatkov/yard-markdown/pull/55) on [skatkov/yard-markdown](https://github.com/skatkov/yard-markdown) (3 days ago) 
-- [Add Antigravity PreToolUse/SessionStart hooks and fix .bundle path detection](https://github.com/skatkov/posh-mcp/pull/21) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (4 days ago) 
-- [Publish standalone pi-posh and pi-durable-posh npm packages](https://github.com/skatkov/posh-mcp/pull/20) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (5 days ago) 
-- [Shorten plugin descriptions across manifests](https://github.com/skatkov/posh-mcp/pull/19) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (5 days ago)
+- [defer 1 MiB outputBuffer ring allocation to improve performance and memory allocation](https://github.com/gooze-dev/gooze/pull/364) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 day ago) 
+- [stage OCI pull unpack and protect reserved report dirs](https://github.com/gooze-dev/gooze/pull/363) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 day ago) 
+- [adapter: bound archive decompression and fail on truncated tar entries](https://github.com/gooze-dev/gooze/pull/362) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 day ago) 
+- [ci: cache gooze binary in mutation testing workflow](https://github.com/gooze-dev/gooze/pull/361) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 day ago) 
+- [replace tablewriter with stdlib table formatter](https://github.com/gooze-dev/gooze/pull/360) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 day ago) 
+- [Reuse compiled schemata binary for baseline checks](https://github.com/gooze-dev/gooze/pull/359) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 day ago) 
+- [Stop scanning all of /proc to significantly improve performance](https://github.com/gooze-dev/gooze/pull/358) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 day ago) 
+- [Interleave multi-package dispatch to eliminate per-package serial convoy](https://github.com/gooze-dev/gooze/pull/357) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 day ago) 
+- [Reuse schemata binary for baseline checks and interleave multi-package dispatch](https://github.com/skatkov/fork-gooze/pull/2) on [skatkov/fork-gooze](https://github.com/skatkov/fork-gooze) (1 day ago) 
+- [emit //line directives in mutant schemata to preserve stack trace lines](https://github.com/gooze-dev/gooze/pull/356) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 day ago)
 
 #### 📓 Gists I wrote
  
