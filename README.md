@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
  
+- [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (today) 
 - [gooze-dev/gooze](https://github.com/gooze-dev/gooze) - Mutation testing for Go: incremental cache, CI sharding, OCI baselines (1 day ago) 
 - [skatkov/devtui](https://github.com/skatkov/devtui) - A Swiss-army app for developers (3 days ago) 
 - [skatkov/yard-markdown](https://github.com/skatkov/yard-markdown) - yard plugin to generate markdown documentation (5 days ago) 
-- [skatkov/rdoc-markdown](https://github.com/skatkov/rdoc-markdown) - RDoc plugin to output markdown documentation (5 days ago) 
-- [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (1 week ago)
+- [skatkov/rdoc-markdown](https://github.com/skatkov/rdoc-markdown) - RDoc plugin to output markdown documentation (5 days ago)
 
 #### 🌱 My latest projects
  
@@ -19,16 +19,16 @@
 
 #### 🔨 My recent Pull Requests
  
+- [Rename Antigravity plugin MCP server from posh to docs](https://github.com/skatkov/posh-mcp/pull/22) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (today) 
+- [Mention key source in a DecryptionError message](https://github.com/rails/rails/pull/60683) on [rails/rails](https://github.com/rails/rails) (today) 
+- [fix(bind): resolve silent string and regex corruption on \\? in positional queries](https://github.com/ClickHouse/clickhouse-go/pull/2354) on [ClickHouse/clickhouse-go](https://github.com/ClickHouse/clickhouse-go) (today) 
+- [Clean-up: remove unused helper function mapKeysInOrder](https://github.com/ClickHouse/clickhouse-go/pull/2353) on [ClickHouse/clickhouse-go](https://github.com/ClickHouse/clickhouse-go) (today) 
 - [comparison: use go/types via ExprTypes instead of AST type guessing](https://github.com/gooze-dev/gooze/pull/370) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 day ago) 
 - [perf: index each file once instead of reparsing per comparison](https://github.com/gooze-dev/gooze/pull/369) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 day ago) 
 - [perf: render unified diffs directly and drop go-difflib](https://github.com/gooze-dev/gooze/pull/368) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 day ago) 
 - [bug: guard shadowed or zero-arg len and cap calls](https://github.com/gooze-dev/gooze/pull/367) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 day ago) 
 - [comparison &amp; diff: fix shadowed len/cap crash, move type checks to go/types, and speed up mutation generation 5-6x](https://github.com/skatkov/fork-gooze/pull/3) on [skatkov/fork-gooze](https://github.com/skatkov/fork-gooze) (1 day ago) 
-- [bug: deduplicate schemata mutant IDs and guard binary lifecycle](https://github.com/gooze-dev/gooze/pull/366) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 day ago) 
-- [defer 1 MiB outputBuffer ring allocation to improve performance and memory allocation](https://github.com/gooze-dev/gooze/pull/364) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (2 days ago) 
-- [stage OCI pull unpack and protect reserved report dirs](https://github.com/gooze-dev/gooze/pull/363) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (2 days ago) 
-- [adapter: bound archive decompression and fail on truncated tar entries](https://github.com/gooze-dev/gooze/pull/362) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (2 days ago) 
-- [ci: cache gooze binary in mutation testing workflow](https://github.com/gooze-dev/gooze/pull/361) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (2 days ago)
+- [bug: deduplicate schemata mutant IDs and guard binary lifecycle](https://github.com/gooze-dev/gooze/pull/366) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 day ago)
 
 #### 📓 Gists I wrote
  
