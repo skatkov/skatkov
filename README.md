@@ -2,10 +2,10 @@
 
 #### 👷 Check out what I'm currently working on
  
-- [skatkov/aimusictube.com](https://github.com/skatkov/aimusictube.com) -  (1 day ago) 
-- [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (1 day ago) 
-- [gooze-dev/gooze](https://github.com/gooze-dev/gooze) - Mutation testing for Go: incremental cache, CI sharding, OCI baselines (3 days ago) 
-- [skatkov/devtui](https://github.com/skatkov/devtui) - A Swiss-army app for developers (5 days ago) 
+- [skatkov/aimusictube.com](https://github.com/skatkov/aimusictube.com) -  (2 days ago) 
+- [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (2 days ago) 
+- [gooze-dev/gooze](https://github.com/gooze-dev/gooze) - Mutation testing for Go: incremental cache, CI sharding, OCI baselines (4 days ago) 
+- [skatkov/devtui](https://github.com/skatkov/devtui) - A Swiss-army app for developers (6 days ago) 
 - [skatkov/yard-markdown](https://github.com/skatkov/yard-markdown) - yard plugin to generate markdown documentation (1 week ago)
 
 #### 🌱 My latest projects
@@ -19,16 +19,16 @@
 
 #### 🔨 My recent Pull Requests
  
-- [bug: don&#39;t hang in the TUI when stdin isn&#39;t a terminal](https://github.com/gooze-dev/gooze/pull/371) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (today) 
-- [cli: require a TTY on stdin for the TUI](https://github.com/skatkov/fork-gooze/pull/4) on [skatkov/fork-gooze](https://github.com/skatkov/fork-gooze) (today) 
-- [Rename Antigravity plugin MCP server from posh to docs](https://github.com/skatkov/posh-mcp/pull/22) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (2 days ago) 
-- [Mention key source in a DecryptionError message](https://github.com/rails/rails/pull/60683) on [rails/rails](https://github.com/rails/rails) (2 days ago) 
-- [fix(bind): resolve silent string and regex corruption on \\? in positional queries](https://github.com/ClickHouse/clickhouse-go/pull/2354) on [ClickHouse/clickhouse-go](https://github.com/ClickHouse/clickhouse-go) (2 days ago) 
-- [Clean-up: remove unused helper function mapKeysInOrder](https://github.com/ClickHouse/clickhouse-go/pull/2353) on [ClickHouse/clickhouse-go](https://github.com/ClickHouse/clickhouse-go) (2 days ago) 
-- [comparison: use go/types via ExprTypes instead of AST type guessing](https://github.com/gooze-dev/gooze/pull/370) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (3 days ago) 
-- [perf: index each file once instead of reparsing per comparison](https://github.com/gooze-dev/gooze/pull/369) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (3 days ago) 
-- [perf: render unified diffs directly and drop go-difflib](https://github.com/gooze-dev/gooze/pull/368) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (3 days ago) 
-- [bug: guard shadowed or zero-arg len and cap calls](https://github.com/gooze-dev/gooze/pull/367) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (3 days ago)
+- [bug: don&#39;t hang in the TUI when stdin isn&#39;t a terminal](https://github.com/gooze-dev/gooze/pull/371) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 day ago) 
+- [cli: require a TTY on stdin for the TUI](https://github.com/skatkov/fork-gooze/pull/4) on [skatkov/fork-gooze](https://github.com/skatkov/fork-gooze) (1 day ago) 
+- [Rename Antigravity plugin MCP server from posh to docs](https://github.com/skatkov/posh-mcp/pull/22) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (3 days ago) 
+- [Mention key source in a DecryptionError message](https://github.com/rails/rails/pull/60683) on [rails/rails](https://github.com/rails/rails) (3 days ago) 
+- [fix(bind): resolve silent string and regex corruption on \\? in positional queries](https://github.com/ClickHouse/clickhouse-go/pull/2354) on [ClickHouse/clickhouse-go](https://github.com/ClickHouse/clickhouse-go) (3 days ago) 
+- [Clean-up: remove unused helper function mapKeysInOrder](https://github.com/ClickHouse/clickhouse-go/pull/2353) on [ClickHouse/clickhouse-go](https://github.com/ClickHouse/clickhouse-go) (3 days ago) 
+- [comparison: use go/types via ExprTypes instead of AST type guessing](https://github.com/gooze-dev/gooze/pull/370) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (4 days ago) 
+- [perf: index each file once instead of reparsing per comparison](https://github.com/gooze-dev/gooze/pull/369) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (4 days ago) 
+- [perf: render unified diffs directly and drop go-difflib](https://github.com/gooze-dev/gooze/pull/368) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (4 days ago) 
+- [bug: guard shadowed or zero-arg len and cap calls](https://github.com/gooze-dev/gooze/pull/367) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (4 days ago)
 
 #### 📓 Gists I wrote
  
