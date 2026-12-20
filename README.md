@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
  
+- [ruby/rdoc](https://github.com/ruby/rdoc) - RDoc produces HTML and online documentation for Ruby projects. (today) 
 - [skatkov/aimusictube.com](https://github.com/skatkov/aimusictube.com) -  (2 days ago) 
 - [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (2 days ago) 
 - [gooze-dev/gooze](https://github.com/gooze-dev/gooze) - Mutation testing for Go: incremental cache, CI sharding, OCI baselines (4 days ago) 
-- [skatkov/devtui](https://github.com/skatkov/devtui) - A Swiss-army app for developers (6 days ago) 
-- [skatkov/yard-markdown](https://github.com/skatkov/yard-markdown) - yard plugin to generate markdown documentation (1 week ago)
+- [skatkov/devtui](https://github.com/skatkov/devtui) - A Swiss-army app for developers (6 days ago)
 
 #### 🌱 My latest projects
  
