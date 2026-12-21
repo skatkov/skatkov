@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
  
+- [skatkov/devtui](https://github.com/skatkov/devtui) - A Swiss-army app for developers (today) 
 - [ruby/rdoc](https://github.com/ruby/rdoc) - RDoc produces HTML and online documentation for Ruby projects. (1 day ago) 
-- [skatkov/aimusictube.com](https://github.com/skatkov/aimusictube.com) -  (3 days ago) 
 - [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (3 days ago) 
-- [gooze-dev/gooze](https://github.com/gooze-dev/gooze) - Mutation testing for Go: incremental cache, CI sharding, OCI baselines (5 days ago) 
-- [skatkov/devtui](https://github.com/skatkov/devtui) - A Swiss-army app for developers (1 week ago)
+- [skatkov/aimusictube.com](https://github.com/skatkov/aimusictube.com) -  (3 days ago) 
+- [gooze-dev/gooze](https://github.com/gooze-dev/gooze) - Mutation testing for Go: incremental cache, CI sharding, OCI baselines (5 days ago)
 
 #### 🌱 My latest projects
  
@@ -19,6 +19,8 @@
 
 #### 🔨 My recent Pull Requests
  
+- [ci: move macOS build off PRs and remove nightly fuzzing (tier 2)](https://github.com/skatkov/devtui/pull/276) on [skatkov/devtui](https://github.com/skatkov/devtui) (today) 
+- [ci: optimize GitHub Actions workflows (tier 1)](https://github.com/skatkov/devtui/pull/274) on [skatkov/devtui](https://github.com/skatkov/devtui) (today) 
 - [Fix QueryRow leaking connections on scan errors](https://github.com/ClickHouse/clickhouse-go/pull/2387) on [ClickHouse/clickhouse-go](https://github.com/ClickHouse/clickhouse-go) (1 day ago) 
 - [bug: don&#39;t hang in the TUI when stdin isn&#39;t a terminal](https://github.com/gooze-dev/gooze/pull/371) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (2 days ago) 
 - [cli: require a TTY on stdin for the TUI](https://github.com/skatkov/fork-gooze/pull/4) on [skatkov/fork-gooze](https://github.com/skatkov/fork-gooze) (2 days ago) 
@@ -26,9 +28,7 @@
 - [Mention key source in a DecryptionError message](https://github.com/rails/rails/pull/60683) on [rails/rails](https://github.com/rails/rails) (4 days ago) 
 - [fix(bind): resolve silent string and regex corruption on \\? in positional queries](https://github.com/ClickHouse/clickhouse-go/pull/2354) on [ClickHouse/clickhouse-go](https://github.com/ClickHouse/clickhouse-go) (4 days ago) 
 - [Clean-up: remove unused helper function mapKeysInOrder](https://github.com/ClickHouse/clickhouse-go/pull/2353) on [ClickHouse/clickhouse-go](https://github.com/ClickHouse/clickhouse-go) (4 days ago) 
-- [comparison: use go/types via ExprTypes instead of AST type guessing](https://github.com/gooze-dev/gooze/pull/370) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (5 days ago) 
-- [perf: index each file once instead of reparsing per comparison](https://github.com/gooze-dev/gooze/pull/369) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (5 days ago) 
-- [perf: render unified diffs directly and drop go-difflib](https://github.com/gooze-dev/gooze/pull/368) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (5 days ago)
+- [comparison: use go/types via ExprTypes instead of AST type guessing](https://github.com/gooze-dev/gooze/pull/370) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (5 days ago)
 
 #### 📓 Gists I wrote
  
