@@ -19,16 +19,16 @@
 
 #### 🔨 My recent Pull Requests
  
+- [fix: ensure Pragmas#table_info closes its statement on break or raise](https://github.com/sparklemotion/sqlite3-ruby/pull/804) on [sparklemotion/sqlite3-ruby](https://github.com/sparklemotion/sqlite3-ruby) (today) 
+- [fix: unvalidated SQL interpolation and KeyError regressions in Pragmas#set_enum_pragma](https://github.com/sparklemotion/sqlite3-ruby/pull/803) on [sparklemotion/sqlite3-ruby](https://github.com/sparklemotion/sqlite3-ruby) (today) 
+- [fix: roll back Database#transaction on non-StandardError exceptions](https://github.com/sparklemotion/sqlite3-ruby/pull/802) on [sparklemotion/sqlite3-ruby](https://github.com/sparklemotion/sqlite3-ruby) (today) 
 - [fix: keep offline permission tightening across failed mode changes](https://github.com/charmbracelet/crush/pull/4878) on [charmbracelet/crush](https://github.com/charmbracelet/crush) (2 days ago) 
 - [fix(config): re-resolve custom provider API key templates on 401](https://github.com/charmbracelet/crush/pull/4875) on [charmbracelet/crush](https://github.com/charmbracelet/crush) (2 days ago) 
 - [Improve PreToolUse redirect guidance and enable eager Antigravity POSH tools](https://github.com/skatkov/posh-mcp/pull/24) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (2 days ago) 
 - [ci: move macOS build off PRs and remove nightly fuzzing (tier 2)](https://github.com/skatkov/devtui/pull/276) on [skatkov/devtui](https://github.com/skatkov/devtui) (3 days ago) 
 - [ci: optimize GitHub Actions workflows (tier 1)](https://github.com/skatkov/devtui/pull/274) on [skatkov/devtui](https://github.com/skatkov/devtui) (3 days ago) 
 - [Fix QueryRow leaking connections on scan errors](https://github.com/ClickHouse/clickhouse-go/pull/2387) on [ClickHouse/clickhouse-go](https://github.com/ClickHouse/clickhouse-go) (4 days ago) 
-- [bug: don&#39;t hang in the TUI when stdin isn&#39;t a terminal](https://github.com/gooze-dev/gooze/pull/371) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (5 days ago) 
-- [cli: require a TTY on stdin for the TUI](https://github.com/skatkov/fork-gooze/pull/4) on [skatkov/fork-gooze](https://github.com/skatkov/fork-gooze) (5 days ago) 
-- [Rename Antigravity plugin MCP server from posh to docs](https://github.com/skatkov/posh-mcp/pull/22) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (1 week ago) 
-- [Mention key source in a DecryptionError message](https://github.com/rails/rails/pull/60683) on [rails/rails](https://github.com/rails/rails) (1 week ago)
+- [bug: don&#39;t hang in the TUI when stdin isn&#39;t a terminal](https://github.com/gooze-dev/gooze/pull/371) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (5 days ago)
 
 #### 📓 Gists I wrote
  
