@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
  
-- [skatkov/posh-blood](https://github.com/skatkov/posh-blood) -  (2 days ago) 
-- [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (3 days ago) 
-- [skatkov/devtui](https://github.com/skatkov/devtui) - A Swiss-army app for developers (4 days ago) 
-- [ruby/rdoc](https://github.com/ruby/rdoc) - RDoc produces HTML and online documentation for Ruby projects. (5 days ago) 
-- [rails/rails](https://github.com/rails/rails) - Ruby on Rails (6 days ago)
+- [skatkov/posh-blood](https://github.com/skatkov/posh-blood) -  (3 days ago) 
+- [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (4 days ago) 
+- [skatkov/devtui](https://github.com/skatkov/devtui) - A Swiss-army app for developers (5 days ago) 
+- [ruby/rdoc](https://github.com/ruby/rdoc) - RDoc produces HTML and online documentation for Ruby projects. (6 days ago) 
+- [rails/rails](https://github.com/rails/rails) - Ruby on Rails (1 week ago)
 
 #### 🌱 My latest projects
  
@@ -19,22 +19,22 @@
 
 #### 🔨 My recent Pull Requests
  
-- [fix: ensure Pragmas#table_info closes its statement on break or raise](https://github.com/sparklemotion/sqlite3-ruby/pull/804) on [sparklemotion/sqlite3-ruby](https://github.com/sparklemotion/sqlite3-ruby) (1 day ago) 
-- [fix: unvalidated SQL interpolation and KeyError regressions in Pragmas#set_enum_pragma](https://github.com/sparklemotion/sqlite3-ruby/pull/803) on [sparklemotion/sqlite3-ruby](https://github.com/sparklemotion/sqlite3-ruby) (1 day ago) 
-- [fix: roll back Database#transaction on non-StandardError exceptions](https://github.com/sparklemotion/sqlite3-ruby/pull/802) on [sparklemotion/sqlite3-ruby](https://github.com/sparklemotion/sqlite3-ruby) (1 day ago) 
-- [fix: keep offline permission tightening across failed mode changes](https://github.com/charmbracelet/crush/pull/4878) on [charmbracelet/crush](https://github.com/charmbracelet/crush) (3 days ago) 
-- [fix(config): re-resolve custom provider API key templates on 401](https://github.com/charmbracelet/crush/pull/4875) on [charmbracelet/crush](https://github.com/charmbracelet/crush) (3 days ago) 
-- [Improve PreToolUse redirect guidance and enable eager Antigravity POSH tools](https://github.com/skatkov/posh-mcp/pull/24) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (3 days ago) 
-- [ci: move macOS build off PRs and remove nightly fuzzing (tier 2)](https://github.com/skatkov/devtui/pull/276) on [skatkov/devtui](https://github.com/skatkov/devtui) (4 days ago) 
-- [ci: optimize GitHub Actions workflows (tier 1)](https://github.com/skatkov/devtui/pull/274) on [skatkov/devtui](https://github.com/skatkov/devtui) (4 days ago) 
-- [Fix QueryRow leaking connections on scan errors](https://github.com/ClickHouse/clickhouse-go/pull/2387) on [ClickHouse/clickhouse-go](https://github.com/ClickHouse/clickhouse-go) (5 days ago) 
-- [bug: don&#39;t hang in the TUI when stdin isn&#39;t a terminal](https://github.com/gooze-dev/gooze/pull/371) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (6 days ago)
+- [fix: ensure Pragmas#table_info closes its statement on break or raise](https://github.com/sparklemotion/sqlite3-ruby/pull/804) on [sparklemotion/sqlite3-ruby](https://github.com/sparklemotion/sqlite3-ruby) (2 days ago) 
+- [fix: unvalidated SQL interpolation and KeyError regressions in Pragmas#set_enum_pragma](https://github.com/sparklemotion/sqlite3-ruby/pull/803) on [sparklemotion/sqlite3-ruby](https://github.com/sparklemotion/sqlite3-ruby) (2 days ago) 
+- [fix: roll back Database#transaction on non-StandardError exceptions](https://github.com/sparklemotion/sqlite3-ruby/pull/802) on [sparklemotion/sqlite3-ruby](https://github.com/sparklemotion/sqlite3-ruby) (2 days ago) 
+- [fix: keep offline permission tightening across failed mode changes](https://github.com/charmbracelet/crush/pull/4878) on [charmbracelet/crush](https://github.com/charmbracelet/crush) (4 days ago) 
+- [fix(config): re-resolve custom provider API key templates on 401](https://github.com/charmbracelet/crush/pull/4875) on [charmbracelet/crush](https://github.com/charmbracelet/crush) (4 days ago) 
+- [Improve PreToolUse redirect guidance and enable eager Antigravity POSH tools](https://github.com/skatkov/posh-mcp/pull/24) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (4 days ago) 
+- [ci: move macOS build off PRs and remove nightly fuzzing (tier 2)](https://github.com/skatkov/devtui/pull/276) on [skatkov/devtui](https://github.com/skatkov/devtui) (5 days ago) 
+- [ci: optimize GitHub Actions workflows (tier 1)](https://github.com/skatkov/devtui/pull/274) on [skatkov/devtui](https://github.com/skatkov/devtui) (5 days ago) 
+- [Fix QueryRow leaking connections on scan errors](https://github.com/ClickHouse/clickhouse-go/pull/2387) on [ClickHouse/clickhouse-go](https://github.com/ClickHouse/clickhouse-go) (6 days ago) 
+- [bug: don&#39;t hang in the TUI when stdin isn&#39;t a terminal](https://github.com/gooze-dev/gooze/pull/371) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 week ago)
 
 #### 📓 Gists I wrote
  
 - [RDoc RBS member lookup benchmark](https://gist.github.com/82f89eaf2269286a42a4adf966d2fd12) (3 months ago) 
 - [RDoc Store Page Lookup Benchmark](https://gist.github.com/4acf6230fc6fbc99c69583c023390d72) (3 months ago) 
-- [RDoc lazy colored tokens benchmark](https://gist.github.com/7e509742651586c1b993a8b15b10a8da) (3 months ago) 
+- [RDoc lazy colored tokens benchmark](https://gist.github.com/7e509742651586c1b993a8b15b10a8da) (4 months ago) 
 - [GitHits session](https://gist.github.com/6430deb29aa17c068e15f72a12d6c25d) (5 months ago) 
 - [5000 top downloads from rubygems](https://gist.github.com/ee1a1876b936abf710baee364cd06e8b) (7 months ago)
 
