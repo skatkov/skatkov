@@ -19,6 +19,7 @@
 
 #### 🔨 My recent Pull Requests
  
+- [Don&#39;t override pg_service.conf host with Unix socket paths on Linux binary gems](https://github.com/ged/ruby-pg/pull/807) on [ged/ruby-pg](https://github.com/ged/ruby-pg) (today) 
 - [fix: ensure Pragmas#table_info closes its statement on break or raise](https://github.com/sparklemotion/sqlite3-ruby/pull/804) on [sparklemotion/sqlite3-ruby](https://github.com/sparklemotion/sqlite3-ruby) (2 days ago) 
 - [fix: unvalidated SQL interpolation and KeyError regressions in Pragmas#set_enum_pragma](https://github.com/sparklemotion/sqlite3-ruby/pull/803) on [sparklemotion/sqlite3-ruby](https://github.com/sparklemotion/sqlite3-ruby) (2 days ago) 
 - [fix: roll back Database#transaction on non-StandardError exceptions](https://github.com/sparklemotion/sqlite3-ruby/pull/802) on [sparklemotion/sqlite3-ruby](https://github.com/sparklemotion/sqlite3-ruby) (2 days ago) 
@@ -27,8 +28,7 @@
 - [Improve PreToolUse redirect guidance and enable eager Antigravity POSH tools](https://github.com/skatkov/posh-mcp/pull/24) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (4 days ago) 
 - [ci: move macOS build off PRs and remove nightly fuzzing (tier 2)](https://github.com/skatkov/devtui/pull/276) on [skatkov/devtui](https://github.com/skatkov/devtui) (5 days ago) 
 - [ci: optimize GitHub Actions workflows (tier 1)](https://github.com/skatkov/devtui/pull/274) on [skatkov/devtui](https://github.com/skatkov/devtui) (5 days ago) 
-- [Fix QueryRow leaking connections on scan errors](https://github.com/ClickHouse/clickhouse-go/pull/2387) on [ClickHouse/clickhouse-go](https://github.com/ClickHouse/clickhouse-go) (6 days ago) 
-- [bug: don&#39;t hang in the TUI when stdin isn&#39;t a terminal](https://github.com/gooze-dev/gooze/pull/371) on [gooze-dev/gooze](https://github.com/gooze-dev/gooze) (1 week ago)
+- [Fix QueryRow leaking connections on scan errors](https://github.com/ClickHouse/clickhouse-go/pull/2387) on [ClickHouse/clickhouse-go](https://github.com/ClickHouse/clickhouse-go) (6 days ago)
 
 #### 📓 Gists I wrote
  
