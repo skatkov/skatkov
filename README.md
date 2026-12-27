@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
  
+- [ged/ruby-pg](https://github.com/ged/ruby-pg) - A PostgreSQL client library for Ruby (1 day ago) 
 - [skatkov/posh-blood](https://github.com/skatkov/posh-blood) -  (4 days ago) 
 - [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (5 days ago) 
 - [skatkov/devtui](https://github.com/skatkov/devtui) - A Swiss-army app for developers (6 days ago) 
-- [ruby/rdoc](https://github.com/ruby/rdoc) - RDoc produces HTML and online documentation for Ruby projects. (1 week ago) 
-- [rails/rails](https://github.com/rails/rails) - Ruby on Rails (1 week ago)
+- [ruby/rdoc](https://github.com/ruby/rdoc) - RDoc produces HTML and online documentation for Ruby projects. (1 week ago)
 
 #### 🌱 My latest projects
  
