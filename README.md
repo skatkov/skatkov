@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
  
+- [julik/geneva_drive](https://github.com/julik/geneva_drive) - Durable execution workflows for Rails (today) 
 - [ged/ruby-pg](https://github.com/ged/ruby-pg) - A PostgreSQL client library for Ruby (2 days ago) 
 - [skatkov/posh-blood](https://github.com/skatkov/posh-blood) -  (5 days ago) 
 - [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (6 days ago) 
-- [skatkov/devtui](https://github.com/skatkov/devtui) - A Swiss-army app for developers (1 week ago) 
-- [ruby/rdoc](https://github.com/ruby/rdoc) - RDoc produces HTML and online documentation for Ruby projects. (1 week ago)
+- [skatkov/devtui](https://github.com/skatkov/devtui) - A Swiss-army app for developers (1 week ago)
 
 #### 🌱 My latest projects
  
