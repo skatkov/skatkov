@@ -2,10 +2,10 @@
 
 #### 👷 Check out what I'm currently working on
  
-- [ged/ruby-pg](https://github.com/ged/ruby-pg) - A PostgreSQL client library for Ruby (1 day ago) 
-- [skatkov/posh-blood](https://github.com/skatkov/posh-blood) -  (4 days ago) 
-- [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (5 days ago) 
-- [skatkov/devtui](https://github.com/skatkov/devtui) - A Swiss-army app for developers (6 days ago) 
+- [ged/ruby-pg](https://github.com/ged/ruby-pg) - A PostgreSQL client library for Ruby (2 days ago) 
+- [skatkov/posh-blood](https://github.com/skatkov/posh-blood) -  (5 days ago) 
+- [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (6 days ago) 
+- [skatkov/devtui](https://github.com/skatkov/devtui) - A Swiss-army app for developers (1 week ago) 
 - [ruby/rdoc](https://github.com/ruby/rdoc) - RDoc produces HTML and online documentation for Ruby projects. (1 week ago)
 
 #### 🌱 My latest projects
@@ -19,15 +19,15 @@
 
 #### 🔨 My recent Pull Requests
  
-- [Don&#39;t override pg_service.conf host with Unix socket paths on Linux binary gems](https://github.com/ged/ruby-pg/pull/807) on [ged/ruby-pg](https://github.com/ged/ruby-pg) (1 day ago) 
-- [fix: ensure Pragmas#table_info closes its statement on break or raise](https://github.com/sparklemotion/sqlite3-ruby/pull/804) on [sparklemotion/sqlite3-ruby](https://github.com/sparklemotion/sqlite3-ruby) (3 days ago) 
-- [fix: unvalidated SQL interpolation and KeyError regressions in Pragmas#set_enum_pragma](https://github.com/sparklemotion/sqlite3-ruby/pull/803) on [sparklemotion/sqlite3-ruby](https://github.com/sparklemotion/sqlite3-ruby) (3 days ago) 
-- [fix: roll back Database#transaction on non-StandardError exceptions](https://github.com/sparklemotion/sqlite3-ruby/pull/802) on [sparklemotion/sqlite3-ruby](https://github.com/sparklemotion/sqlite3-ruby) (3 days ago) 
-- [fix: keep offline permission tightening across failed mode changes](https://github.com/charmbracelet/crush/pull/4878) on [charmbracelet/crush](https://github.com/charmbracelet/crush) (5 days ago) 
-- [fix(config): re-resolve custom provider API key templates on 401](https://github.com/charmbracelet/crush/pull/4875) on [charmbracelet/crush](https://github.com/charmbracelet/crush) (5 days ago) 
-- [Improve PreToolUse redirect guidance and enable eager Antigravity POSH tools](https://github.com/skatkov/posh-mcp/pull/24) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (5 days ago) 
-- [ci: move macOS build off PRs and remove nightly fuzzing (tier 2)](https://github.com/skatkov/devtui/pull/276) on [skatkov/devtui](https://github.com/skatkov/devtui) (6 days ago) 
-- [ci: optimize GitHub Actions workflows (tier 1)](https://github.com/skatkov/devtui/pull/274) on [skatkov/devtui](https://github.com/skatkov/devtui) (6 days ago) 
+- [Don&#39;t override pg_service.conf host with Unix socket paths on Linux binary gems](https://github.com/ged/ruby-pg/pull/807) on [ged/ruby-pg](https://github.com/ged/ruby-pg) (2 days ago) 
+- [fix: ensure Pragmas#table_info closes its statement on break or raise](https://github.com/sparklemotion/sqlite3-ruby/pull/804) on [sparklemotion/sqlite3-ruby](https://github.com/sparklemotion/sqlite3-ruby) (4 days ago) 
+- [fix: unvalidated SQL interpolation and KeyError regressions in Pragmas#set_enum_pragma](https://github.com/sparklemotion/sqlite3-ruby/pull/803) on [sparklemotion/sqlite3-ruby](https://github.com/sparklemotion/sqlite3-ruby) (4 days ago) 
+- [fix: roll back Database#transaction on non-StandardError exceptions](https://github.com/sparklemotion/sqlite3-ruby/pull/802) on [sparklemotion/sqlite3-ruby](https://github.com/sparklemotion/sqlite3-ruby) (4 days ago) 
+- [fix: keep offline permission tightening across failed mode changes](https://github.com/charmbracelet/crush/pull/4878) on [charmbracelet/crush](https://github.com/charmbracelet/crush) (6 days ago) 
+- [fix(config): re-resolve custom provider API key templates on 401](https://github.com/charmbracelet/crush/pull/4875) on [charmbracelet/crush](https://github.com/charmbracelet/crush) (6 days ago) 
+- [Improve PreToolUse redirect guidance and enable eager Antigravity POSH tools](https://github.com/skatkov/posh-mcp/pull/24) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (6 days ago) 
+- [ci: move macOS build off PRs and remove nightly fuzzing (tier 2)](https://github.com/skatkov/devtui/pull/276) on [skatkov/devtui](https://github.com/skatkov/devtui) (1 week ago) 
+- [ci: optimize GitHub Actions workflows (tier 1)](https://github.com/skatkov/devtui/pull/274) on [skatkov/devtui](https://github.com/skatkov/devtui) (1 week ago) 
 - [Fix QueryRow leaking connections on scan errors](https://github.com/ClickHouse/clickhouse-go/pull/2387) on [ClickHouse/clickhouse-go](https://github.com/ClickHouse/clickhouse-go) (1 week ago)
 
 #### 📓 Gists I wrote
@@ -41,7 +41,7 @@
 #### 📜 My blog posts
 
 - [Snooping on GitHits.com](https://skatkov.com/posts/2026-07-15-snooping-on-githits) (5 months ago)
-- [Mutation testing in the age of LLMs](https://skatkov.com/posts/2026-07-01-mutate-all-things) (5 months ago)
+- [Mutation testing in the age of LLMs](https://skatkov.com/posts/2026-07-01-mutate-all-things) (6 months ago)
 - [Signing and notarizing a Mac app on Linux](https://skatkov.com/posts/2026-06-25-signing-and-notarizing-mac-app-on-linux) (6 months ago)
 - [Let it rip](https://skatkov.com/posts/2026-02-14-let-it-rip) (10 months ago)
 - [Warning about deprecations in Ruby](https://skatkov.com/posts/2025-10-18-warning-about-deprecations-in-ruby) (1 year ago)
