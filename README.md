@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
  
-- [charmbracelet/glamour](https://github.com/charmbracelet/glamour) - Stylesheet-based markdown rendering for your CLI apps 💇🏻‍♀️ (today) 
-- [skatkov/devtui](https://github.com/skatkov/devtui) - A Swiss-army app for developers (today) 
-- [julik/geneva_drive](https://github.com/julik/geneva_drive) - Durable execution workflows for Rails (1 day ago) 
-- [ged/ruby-pg](https://github.com/ged/ruby-pg) - A PostgreSQL client library for Ruby (3 days ago) 
-- [skatkov/posh-blood](https://github.com/skatkov/posh-blood) -  (6 days ago)
+- [charmbracelet/glamour](https://github.com/charmbracelet/glamour) - Stylesheet-based markdown rendering for your CLI apps 💇🏻‍♀️ (1 day ago) 
+- [skatkov/devtui](https://github.com/skatkov/devtui) - A Swiss-army app for developers (1 day ago) 
+- [julik/geneva_drive](https://github.com/julik/geneva_drive) - Durable execution workflows for Rails (2 days ago) 
+- [ged/ruby-pg](https://github.com/ged/ruby-pg) - A PostgreSQL client library for Ruby (4 days ago) 
+- [skatkov/posh-blood](https://github.com/skatkov/posh-blood) -  (1 week ago)
 
 #### 🌱 My latest projects
  
@@ -19,12 +19,12 @@
 
 #### 🔨 My recent Pull Requests
  
-- [ci: isolate Go build caches and add prefix restore-keys](https://github.com/skatkov/devtui/pull/280) on [skatkov/devtui](https://github.com/skatkov/devtui) (today) 
-- [test(yamlfmt): validate all documents in FuzzFormatYAML](https://github.com/skatkov/devtui/pull/279) on [skatkov/devtui](https://github.com/skatkov/devtui) (1 day ago) 
-- [Don&#39;t override pg_service.conf host with Unix socket paths on Linux binary gems](https://github.com/ged/ruby-pg/pull/807) on [ged/ruby-pg](https://github.com/ged/ruby-pg) (3 days ago) 
-- [fix: ensure Pragmas#table_info closes its statement on break or raise](https://github.com/sparklemotion/sqlite3-ruby/pull/804) on [sparklemotion/sqlite3-ruby](https://github.com/sparklemotion/sqlite3-ruby) (5 days ago) 
-- [fix: unvalidated SQL interpolation and KeyError regressions in Pragmas#set_enum_pragma](https://github.com/sparklemotion/sqlite3-ruby/pull/803) on [sparklemotion/sqlite3-ruby](https://github.com/sparklemotion/sqlite3-ruby) (5 days ago) 
-- [fix: roll back Database#transaction on non-StandardError exceptions](https://github.com/sparklemotion/sqlite3-ruby/pull/802) on [sparklemotion/sqlite3-ruby](https://github.com/sparklemotion/sqlite3-ruby) (5 days ago) 
+- [ci: isolate Go build caches and add prefix restore-keys](https://github.com/skatkov/devtui/pull/280) on [skatkov/devtui](https://github.com/skatkov/devtui) (1 day ago) 
+- [test(yamlfmt): validate all documents in FuzzFormatYAML](https://github.com/skatkov/devtui/pull/279) on [skatkov/devtui](https://github.com/skatkov/devtui) (2 days ago) 
+- [Don&#39;t override pg_service.conf host with Unix socket paths on Linux binary gems](https://github.com/ged/ruby-pg/pull/807) on [ged/ruby-pg](https://github.com/ged/ruby-pg) (4 days ago) 
+- [fix: ensure Pragmas#table_info closes its statement on break or raise](https://github.com/sparklemotion/sqlite3-ruby/pull/804) on [sparklemotion/sqlite3-ruby](https://github.com/sparklemotion/sqlite3-ruby) (6 days ago) 
+- [fix: unvalidated SQL interpolation and KeyError regressions in Pragmas#set_enum_pragma](https://github.com/sparklemotion/sqlite3-ruby/pull/803) on [sparklemotion/sqlite3-ruby](https://github.com/sparklemotion/sqlite3-ruby) (6 days ago) 
+- [fix: roll back Database#transaction on non-StandardError exceptions](https://github.com/sparklemotion/sqlite3-ruby/pull/802) on [sparklemotion/sqlite3-ruby](https://github.com/sparklemotion/sqlite3-ruby) (6 days ago) 
 - [fix: keep offline permission tightening across failed mode changes](https://github.com/charmbracelet/crush/pull/4878) on [charmbracelet/crush](https://github.com/charmbracelet/crush) (1 week ago) 
 - [fix(config): re-resolve custom provider API key templates on 401](https://github.com/charmbracelet/crush/pull/4875) on [charmbracelet/crush](https://github.com/charmbracelet/crush) (1 week ago) 
 - [Improve PreToolUse redirect guidance and enable eager Antigravity POSH tools](https://github.com/skatkov/posh-mcp/pull/24) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (1 week ago) 
