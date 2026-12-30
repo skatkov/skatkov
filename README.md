@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
  
-- [charmbracelet/glamour](https://github.com/charmbracelet/glamour) - Stylesheet-based markdown rendering for your CLI apps 💇🏻‍♀️ (1 day ago) 
+- [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (today) 
+- [skatkov/webhukhs](https://github.com/skatkov/webhukhs) - Webhook processing engine for Rails apps (today) 
 - [skatkov/devtui](https://github.com/skatkov/devtui) - A Swiss-army app for developers (1 day ago) 
-- [julik/geneva_drive](https://github.com/julik/geneva_drive) - Durable execution workflows for Rails (2 days ago) 
-- [ged/ruby-pg](https://github.com/ged/ruby-pg) - A PostgreSQL client library for Ruby (4 days ago) 
-- [skatkov/posh-blood](https://github.com/skatkov/posh-blood) -  (1 week ago)
+- [charmbracelet/glamour](https://github.com/charmbracelet/glamour) - Stylesheet-based markdown rendering for your CLI apps 💇🏻‍♀️ (1 day ago) 
+- [julik/geneva_drive](https://github.com/julik/geneva_drive) - Durable execution workflows for Rails (2 days ago)
 
 #### 🌱 My latest projects
  
@@ -19,16 +19,16 @@
 
 #### 🔨 My recent Pull Requests
  
+- [ci: upgrade checkout and setup-chrome actions to Node 24 versions](https://github.com/skatkov/webhukhs/pull/36) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (today) 
+- [Use :jsonb for request_headers on PostgreSQL](https://github.com/skatkov/webhukhs/pull/35) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (today) 
+- [ci: run mutation workflow only on pull requests](https://github.com/skatkov/webhukhs/pull/34) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (today) 
+- [ci: share one headless Chrome process across browser test contexts](https://github.com/skatkov/webhukhs/pull/33) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (today) 
+- [ci: upgrade browser-actions/setup-chrome to v2](https://github.com/skatkov/webhukhs/pull/32) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (today) 
+- [ci: cache each Appraisal gemfile directly with setup-ruby](https://github.com/skatkov/webhukhs/pull/31) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (today) 
+- [Add Antigravity Marketplace fields to plugin manifest](https://github.com/skatkov/posh-mcp/pull/25) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (today) 
+- [Preserve ASCII-8BIT encoding for stored request headers](https://github.com/skatkov/webhukhs/pull/29) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (today) 
 - [ci: isolate Go build caches and add prefix restore-keys](https://github.com/skatkov/devtui/pull/280) on [skatkov/devtui](https://github.com/skatkov/devtui) (1 day ago) 
-- [test(yamlfmt): validate all documents in FuzzFormatYAML](https://github.com/skatkov/devtui/pull/279) on [skatkov/devtui](https://github.com/skatkov/devtui) (2 days ago) 
-- [Don&#39;t override pg_service.conf host with Unix socket paths on Linux binary gems](https://github.com/ged/ruby-pg/pull/807) on [ged/ruby-pg](https://github.com/ged/ruby-pg) (4 days ago) 
-- [fix: ensure Pragmas#table_info closes its statement on break or raise](https://github.com/sparklemotion/sqlite3-ruby/pull/804) on [sparklemotion/sqlite3-ruby](https://github.com/sparklemotion/sqlite3-ruby) (6 days ago) 
-- [fix: unvalidated SQL interpolation and KeyError regressions in Pragmas#set_enum_pragma](https://github.com/sparklemotion/sqlite3-ruby/pull/803) on [sparklemotion/sqlite3-ruby](https://github.com/sparklemotion/sqlite3-ruby) (6 days ago) 
-- [fix: roll back Database#transaction on non-StandardError exceptions](https://github.com/sparklemotion/sqlite3-ruby/pull/802) on [sparklemotion/sqlite3-ruby](https://github.com/sparklemotion/sqlite3-ruby) (6 days ago) 
-- [fix: keep offline permission tightening across failed mode changes](https://github.com/charmbracelet/crush/pull/4878) on [charmbracelet/crush](https://github.com/charmbracelet/crush) (1 week ago) 
-- [fix(config): re-resolve custom provider API key templates on 401](https://github.com/charmbracelet/crush/pull/4875) on [charmbracelet/crush](https://github.com/charmbracelet/crush) (1 week ago) 
-- [Improve PreToolUse redirect guidance and enable eager Antigravity POSH tools](https://github.com/skatkov/posh-mcp/pull/24) on [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) (1 week ago) 
-- [ci: move macOS build off PRs and remove nightly fuzzing (tier 2)](https://github.com/skatkov/devtui/pull/276) on [skatkov/devtui](https://github.com/skatkov/devtui) (1 week ago)
+- [test(yamlfmt): validate all documents in FuzzFormatYAML](https://github.com/skatkov/devtui/pull/279) on [skatkov/devtui](https://github.com/skatkov/devtui) (2 days ago)
 
 #### 📓 Gists I wrote
  
