@@ -3,8 +3,8 @@
 #### 👷 Check out what I'm currently working on
  
 - [skatkov/devtui](https://github.com/skatkov/devtui) - A Swiss-army app for developers (today) 
-- [skatkov/webhukhs](https://github.com/skatkov/webhukhs) - Webhook processing engine for Rails apps (1 day ago) 
 - [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (1 day ago) 
+- [skatkov/webhukhs](https://github.com/skatkov/webhukhs) - Webhook processing engine for Rails apps (1 day ago) 
 - [charmbracelet/glamour](https://github.com/charmbracelet/glamour) - Stylesheet-based markdown rendering for your CLI apps 💇🏻‍♀️ (2 days ago) 
 - [julik/geneva_drive](https://github.com/julik/geneva_drive) - Durable execution workflows for Rails (3 days ago)
 
@@ -19,6 +19,8 @@
 
 #### 🔨 My recent Pull Requests
  
+- [prove: treat effectively-immutable package globals as constant](https://github.com/mirendev/proof/pull/10) on [mirendev/proof](https://github.com/mirendev/proof) (today) 
+- [contract: mark errors.New and fmt.Errorf results non-nil](https://github.com/mirendev/proof/pull/9) on [mirendev/proof](https://github.com/mirendev/proof) (today) 
 - [type-aware NoPanic for comparable generics](https://github.com/mirendev/proof/pull/8) on [mirendev/proof](https://github.com/mirendev/proof) (today) 
 - [fix(csv2json): cap sparse array index to prevent overflow panic](https://github.com/skatkov/devtui/pull/283) on [skatkov/devtui](https://github.com/skatkov/devtui) (today) 
 - [chore: onboard Proof static contract checking across devtui](https://github.com/skatkov/devtui/pull/282) on [skatkov/devtui](https://github.com/skatkov/devtui) (today) 
@@ -26,9 +28,7 @@
 - [ci: upgrade checkout and setup-chrome actions to Node 24 versions](https://github.com/skatkov/webhukhs/pull/36) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (1 day ago) 
 - [Use :jsonb for request_headers on PostgreSQL](https://github.com/skatkov/webhukhs/pull/35) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (1 day ago) 
 - [ci: run mutation workflow only on pull requests](https://github.com/skatkov/webhukhs/pull/34) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (1 day ago) 
-- [ci: share one headless Chrome process across browser test contexts](https://github.com/skatkov/webhukhs/pull/33) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (1 day ago) 
-- [ci: upgrade browser-actions/setup-chrome to v2](https://github.com/skatkov/webhukhs/pull/32) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (1 day ago) 
-- [ci: cache each Appraisal gemfile directly with setup-ruby](https://github.com/skatkov/webhukhs/pull/31) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (1 day ago)
+- [ci: share one headless Chrome process across browser test contexts](https://github.com/skatkov/webhukhs/pull/33) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (1 day ago)
 
 #### 📓 Gists I wrote
  
