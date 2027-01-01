@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
  
-- [skatkov/devtui](https://github.com/skatkov/devtui) - A Swiss-army app for developers (today) 
-- [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (1 day ago) 
-- [skatkov/webhukhs](https://github.com/skatkov/webhukhs) - Webhook processing engine for Rails apps (1 day ago) 
-- [charmbracelet/glamour](https://github.com/charmbracelet/glamour) - Stylesheet-based markdown rendering for your CLI apps 💇🏻‍♀️ (2 days ago) 
-- [julik/geneva_drive](https://github.com/julik/geneva_drive) - Durable execution workflows for Rails (3 days ago)
+- [skatkov/devtui](https://github.com/skatkov/devtui) - A Swiss-army app for developers (1 day ago) 
+- [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (2 days ago) 
+- [skatkov/webhukhs](https://github.com/skatkov/webhukhs) - Webhook processing engine for Rails apps (2 days ago) 
+- [charmbracelet/glamour](https://github.com/charmbracelet/glamour) - Stylesheet-based markdown rendering for your CLI apps 💇🏻‍♀️ (3 days ago) 
+- [julik/geneva_drive](https://github.com/julik/geneva_drive) - Durable execution workflows for Rails (4 days ago)
 
 #### 🌱 My latest projects
  
@@ -19,16 +19,16 @@
 
 #### 🔨 My recent Pull Requests
  
-- [prove: treat effectively-immutable package globals as constant](https://github.com/mirendev/proof/pull/10) on [mirendev/proof](https://github.com/mirendev/proof) (today) 
-- [contract: mark errors.New and fmt.Errorf results non-nil](https://github.com/mirendev/proof/pull/9) on [mirendev/proof](https://github.com/mirendev/proof) (today) 
-- [type-aware NoPanic for comparable generics](https://github.com/mirendev/proof/pull/8) on [mirendev/proof](https://github.com/mirendev/proof) (today) 
-- [fix(csv2json): cap sparse array index to prevent overflow panic](https://github.com/skatkov/devtui/pull/283) on [skatkov/devtui](https://github.com/skatkov/devtui) (today) 
-- [chore: onboard Proof static contract checking across devtui](https://github.com/skatkov/devtui/pull/282) on [skatkov/devtui](https://github.com/skatkov/devtui) (today) 
-- [fix(password): reject negative password lengths before allocation](https://github.com/skatkov/devtui/pull/281) on [skatkov/devtui](https://github.com/skatkov/devtui) (today) 
-- [ci: upgrade checkout and setup-chrome actions to Node 24 versions](https://github.com/skatkov/webhukhs/pull/36) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (1 day ago) 
-- [Use :jsonb for request_headers on PostgreSQL](https://github.com/skatkov/webhukhs/pull/35) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (1 day ago) 
-- [ci: run mutation workflow only on pull requests](https://github.com/skatkov/webhukhs/pull/34) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (1 day ago) 
-- [ci: share one headless Chrome process across browser test contexts](https://github.com/skatkov/webhukhs/pull/33) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (1 day ago)
+- [prove: treat effectively-immutable package globals as constant](https://github.com/mirendev/proof/pull/10) on [mirendev/proof](https://github.com/mirendev/proof) (1 day ago) 
+- [contract: mark errors.New and fmt.Errorf results non-nil](https://github.com/mirendev/proof/pull/9) on [mirendev/proof](https://github.com/mirendev/proof) (1 day ago) 
+- [type-aware NoPanic for comparable generics](https://github.com/mirendev/proof/pull/8) on [mirendev/proof](https://github.com/mirendev/proof) (1 day ago) 
+- [fix(csv2json): cap sparse array index to prevent overflow panic](https://github.com/skatkov/devtui/pull/283) on [skatkov/devtui](https://github.com/skatkov/devtui) (1 day ago) 
+- [chore: onboard Proof static contract checking across devtui](https://github.com/skatkov/devtui/pull/282) on [skatkov/devtui](https://github.com/skatkov/devtui) (1 day ago) 
+- [fix(password): reject negative password lengths before allocation](https://github.com/skatkov/devtui/pull/281) on [skatkov/devtui](https://github.com/skatkov/devtui) (1 day ago) 
+- [ci: upgrade checkout and setup-chrome actions to Node 24 versions](https://github.com/skatkov/webhukhs/pull/36) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (2 days ago) 
+- [Use :jsonb for request_headers on PostgreSQL](https://github.com/skatkov/webhukhs/pull/35) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (2 days ago) 
+- [ci: run mutation workflow only on pull requests](https://github.com/skatkov/webhukhs/pull/34) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (2 days ago) 
+- [ci: share one headless Chrome process across browser test contexts](https://github.com/skatkov/webhukhs/pull/33) on [skatkov/webhukhs](https://github.com/skatkov/webhukhs) (2 days ago)
 
 #### 📓 Gists I wrote
  
