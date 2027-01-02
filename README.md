@@ -19,6 +19,8 @@
 
 #### 🔨 My recent Pull Requests
  
+- [proofgen: skip functions declaring non-empty constrain.Needs](https://github.com/mirendev/proof/pull/32) on [mirendev/proof](https://github.com/mirendev/proof) (today) 
+- [cmd: resolve active Go toolchain in proofreport and proofgen](https://github.com/mirendev/proof/pull/31) on [mirendev/proof](https://github.com/mirendev/proof) (today) 
 - [report: cache per-package facts on disk and load dependencies lazily](https://github.com/mirendev/proof/pull/30) on [mirendev/proof](https://github.com/mirendev/proof) (1 day ago) 
 - [chore(deps): upgrade bubbletea v2.5.0, deps, highlighting, and pager padding](https://github.com/skatkov/devtui/pull/293) on [skatkov/devtui](https://github.com/skatkov/devtui) (1 day ago) 
 - [feat(proof): add preconditions, Fails, and capability seals in internal packages](https://github.com/skatkov/devtui/pull/292) on [skatkov/devtui](https://github.com/skatkov/devtui) (1 day ago) 
@@ -26,9 +28,7 @@
 - [chore(proof): trim ceremonial effect contracts on trivial helpers](https://github.com/skatkov/devtui/pull/290) on [skatkov/devtui](https://github.com/skatkov/devtui) (1 day ago) 
 - [feat(proof): seal new internal packages and tighten postconditions](https://github.com/skatkov/devtui/pull/289) on [skatkov/devtui](https://github.com/skatkov/devtui) (1 day ago) 
 - [Refactor/simplify codebase](https://github.com/skatkov/devtui/pull/288) on [skatkov/devtui](https://github.com/skatkov/devtui) (1 day ago) 
-- [chore(proof): upgrade miren.dev/proof to v1.2.0](https://github.com/skatkov/devtui/pull/287) on [skatkov/devtui](https://github.com/skatkov/devtui) (1 day ago) 
-- [prove: treat effectively-immutable package globals as constant](https://github.com/mirendev/proof/pull/10) on [mirendev/proof](https://github.com/mirendev/proof) (2 days ago) 
-- [contract: mark errors.New and fmt.Errorf results non-nil](https://github.com/mirendev/proof/pull/9) on [mirendev/proof](https://github.com/mirendev/proof) (2 days ago)
+- [chore(proof): upgrade miren.dev/proof to v1.2.0](https://github.com/skatkov/devtui/pull/287) on [skatkov/devtui](https://github.com/skatkov/devtui) (1 day ago)
 
 #### 📓 Gists I wrote
  
