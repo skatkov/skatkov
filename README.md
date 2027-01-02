@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
  
-- [skatkov/devtui](https://github.com/skatkov/devtui) - A Swiss-army app for developers (today) 
-- [charmbracelet/crush](https://github.com/charmbracelet/crush) - Glamourous agentic coding for all 💘 (today) 
-- [skatkov/webhukhs](https://github.com/skatkov/webhukhs) - Webhook processing engine for Rails apps (2 days ago) 
-- [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (2 days ago) 
-- [charmbracelet/glamour](https://github.com/charmbracelet/glamour) - Stylesheet-based markdown rendering for your CLI apps 💇🏻‍♀️ (3 days ago)
+- [charmbracelet/crush](https://github.com/charmbracelet/crush) - Glamourous agentic coding for all 💘 (1 day ago) 
+- [skatkov/devtui](https://github.com/skatkov/devtui) - A Swiss-army app for developers (1 day ago) 
+- [mirendev/proof](https://github.com/mirendev/proof) - A prototype proof system for Go (1 day ago) 
+- [skatkov/posh-mcp](https://github.com/skatkov/posh-mcp) - Local Ruby documentation MCP server. Public install metadata for proprietary POSH binaries. (3 days ago) 
+- [skatkov/webhukhs](https://github.com/skatkov/webhukhs) - Webhook processing engine for Rails apps (3 days ago)
 
 #### 🌱 My latest projects
  
@@ -19,16 +19,16 @@
 
 #### 🔨 My recent Pull Requests
  
-- [chore(deps): upgrade bubbletea v2.5.0, deps, highlighting, and pager padding](https://github.com/skatkov/devtui/pull/293) on [skatkov/devtui](https://github.com/skatkov/devtui) (today) 
-- [feat(proof): add preconditions, Fails, and capability seals in internal packages](https://github.com/skatkov/devtui/pull/292) on [skatkov/devtui](https://github.com/skatkov/devtui) (today) 
-- [feat(tui): adopt canonical Charmbracelet list/filter and fix help padding](https://github.com/skatkov/devtui/pull/291) on [skatkov/devtui](https://github.com/skatkov/devtui) (today) 
-- [chore(proof): trim ceremonial effect contracts on trivial helpers](https://github.com/skatkov/devtui/pull/290) on [skatkov/devtui](https://github.com/skatkov/devtui) (today) 
-- [feat(proof): seal new internal packages and tighten postconditions](https://github.com/skatkov/devtui/pull/289) on [skatkov/devtui](https://github.com/skatkov/devtui) (today) 
-- [Refactor/simplify codebase](https://github.com/skatkov/devtui/pull/288) on [skatkov/devtui](https://github.com/skatkov/devtui) (today) 
-- [chore(proof): upgrade miren.dev/proof to v1.2.0](https://github.com/skatkov/devtui/pull/287) on [skatkov/devtui](https://github.com/skatkov/devtui) (today) 
-- [prove: treat effectively-immutable package globals as constant](https://github.com/mirendev/proof/pull/10) on [mirendev/proof](https://github.com/mirendev/proof) (1 day ago) 
-- [contract: mark errors.New and fmt.Errorf results non-nil](https://github.com/mirendev/proof/pull/9) on [mirendev/proof](https://github.com/mirendev/proof) (1 day ago) 
-- [type-aware NoPanic for comparable generics](https://github.com/mirendev/proof/pull/8) on [mirendev/proof](https://github.com/mirendev/proof) (1 day ago)
+- [report: cache per-package facts on disk and load dependencies lazily](https://github.com/mirendev/proof/pull/30) on [mirendev/proof](https://github.com/mirendev/proof) (1 day ago) 
+- [chore(deps): upgrade bubbletea v2.5.0, deps, highlighting, and pager padding](https://github.com/skatkov/devtui/pull/293) on [skatkov/devtui](https://github.com/skatkov/devtui) (1 day ago) 
+- [feat(proof): add preconditions, Fails, and capability seals in internal packages](https://github.com/skatkov/devtui/pull/292) on [skatkov/devtui](https://github.com/skatkov/devtui) (1 day ago) 
+- [feat(tui): adopt canonical Charmbracelet list/filter and fix help padding](https://github.com/skatkov/devtui/pull/291) on [skatkov/devtui](https://github.com/skatkov/devtui) (1 day ago) 
+- [chore(proof): trim ceremonial effect contracts on trivial helpers](https://github.com/skatkov/devtui/pull/290) on [skatkov/devtui](https://github.com/skatkov/devtui) (1 day ago) 
+- [feat(proof): seal new internal packages and tighten postconditions](https://github.com/skatkov/devtui/pull/289) on [skatkov/devtui](https://github.com/skatkov/devtui) (1 day ago) 
+- [Refactor/simplify codebase](https://github.com/skatkov/devtui/pull/288) on [skatkov/devtui](https://github.com/skatkov/devtui) (1 day ago) 
+- [chore(proof): upgrade miren.dev/proof to v1.2.0](https://github.com/skatkov/devtui/pull/287) on [skatkov/devtui](https://github.com/skatkov/devtui) (1 day ago) 
+- [prove: treat effectively-immutable package globals as constant](https://github.com/mirendev/proof/pull/10) on [mirendev/proof](https://github.com/mirendev/proof) (2 days ago) 
+- [contract: mark errors.New and fmt.Errorf results non-nil](https://github.com/mirendev/proof/pull/9) on [mirendev/proof](https://github.com/mirendev/proof) (2 days ago)
 
 #### 📓 Gists I wrote
  
